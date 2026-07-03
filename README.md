@@ -9,7 +9,9 @@
 
 ## 👩‍💻 About Me
 
-🎓 Master's in Data Science (GPA: **3.97/4.0**)
+Results-driven data and software professional with a Master's in Data Science and hands-on experience in data engineering, analytics, and ML. I specialize in building end-to-end pipelines, BI dashboards, and NLP-powered applications using Python, SQL, AWS, and Power BI. Passionate about turning complex data into actionable insights and scalable solutions.
+
+🎓 Master's in Data Science @ UMass Dartmouth (GPA: **3.97/4.0**)
 
 💼 Interested in
 - Programmer Analyst
