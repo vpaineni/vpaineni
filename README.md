@@ -82,7 +82,7 @@ Results-driven data and software professional with a Master's in Data Science an
 # 📌 Featured Projects
 
 
-### 🌍 [Real-Time Disaster Monitoring Dashboard](https://github.com/vpaineni/Global_Disaster_Monitering_System)
+### 🌍 [Real-Time Disaster Monitoring Dashboard](https://github.com/vpaineni/Real-Time-Disaster-Monitoring)
 *A real-time disaster dashboard that analyzes disaster-related news and visualizes affected locations using NLP and interactive maps.*
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
